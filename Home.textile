@@ -1,0 +1,10 @@
+Welcome to the "Apocalypse Solar" modpack wiki!
+This is the home of questions and answers about the modpack, and possible source code.
+
+***
+
+See the sidebar to navigate between pages
+--------------------------------------->
+
+If you've found any bugs or experienced any crashes,
+or if you'd like to share your opinion on the modpack, don't hesitate - post it here on Github!
