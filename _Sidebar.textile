@@ -1,5 +1,3 @@
-[https://github.com/seriousfreezing/Solar-Apocalypse/wiki](Home)
-
-[https://github.com/seriousfreezing/Solar-Apocalypse/wiki/FAQ](FAQ)
+"Home":https://github.com/seriousfreezing/Solar-Apocalypse/wiki
 
 "FAQ":https://github.com/seriousfreezing/Solar-Apocalypse/wiki/FAQ
