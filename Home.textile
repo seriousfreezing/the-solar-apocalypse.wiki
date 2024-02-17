@@ -1,4 +1,4 @@
-Welcome to the "Apocalypse Solar" modpack wiki!
+Welcome to the "Solar Apocalypse" modpack wiki!
 This is the home of questions and answers about the modpack, and possible source code.
 
 ***
