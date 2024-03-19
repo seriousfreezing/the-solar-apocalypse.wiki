@@ -1,4 +1,4 @@
-### **Why are versions below 1.18.2 (and 1.19.4) no longer being updated?**
+### **Why are versions below 1.19.2 no longer being updated?**
 Well, more and more I'm seeing that these versions are being sidelined and it seems that few people are playing them yet. However, if there are any bugs or crashes reported, I'll still fix them.
 
 ### **Why isn't modpack open-source?**
