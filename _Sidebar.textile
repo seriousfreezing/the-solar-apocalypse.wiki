@@ -1,2 +1,2 @@
-* "🏡Home":https://github.com/seriousfreezing/SolarApocalypse/wiki/%F0%9F%8F%A1Home
+* "Home":https://github.com/seriousfreezing/SolarApocalypse/wiki
 * "❓Frequently Asked Questions":https://github.com/seriousfreezing/SolarApocalypse/wiki/%E2%9D%93Frequently-Asked-Questions
