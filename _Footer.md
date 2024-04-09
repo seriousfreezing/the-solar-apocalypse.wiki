@@ -1,1 +1,0 @@
-[![Bisect Hosting](https://i.imgur.com/S5E1eaO.png)](https://www.bisecthosting.com/SeriousFreezing)
