@@ -2,7 +2,7 @@
 I'll only be releasing new features for 2 versions only.
 
 * 1.20.1 - 'Latest' version of the game.
-* 1.19.2 - Second most current version. 
+* 1.19.4 - LTS version. 
 
 For now, the old versions will only be fixed with bugs and crashes. If someone asks me to return a version, I'll do so if there are enough downloads.
 
