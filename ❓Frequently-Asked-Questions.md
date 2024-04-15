@@ -1,6 +1,6 @@
 # **🔄🚀Versions to be updated and supported**
 * 1.20.1 - 'Latest' version of the game.
-* 1.19.4 - LTS version, but without quests.
+* 1.19.2 - LTS version.
 
 **Versions older than 1.19 will only be fixed bugs and crashes.**
 
