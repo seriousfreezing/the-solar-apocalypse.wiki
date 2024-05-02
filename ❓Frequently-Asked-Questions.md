@@ -1,5 +1,5 @@
 # **🔄🚀Versions to be updated and supported**
-* 1.20.1 - 'Latest' version of the game.
+* 1.20.1 - Latest version of the Solar Apocalypse mod;
 * 1.19.2 - LTS version.
 
 # **🌐Why isn't modpack open-source?**
