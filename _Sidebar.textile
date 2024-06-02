@@ -1,2 +1,3 @@
 * "Home":https://github.com/seriousfreezing/SolarApocalypse/wiki
 * "Frequently Asked Questions":https://github.com/seriousfreezing/SolarApocalypse/wiki/Frequently-Asked-Questions
+* "Post Installation":https://github.com/seriousfreezing/SolarApocalypse/wiki/Post-Installation
