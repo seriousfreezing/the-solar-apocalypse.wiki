@@ -11,3 +11,13 @@ There are two commands to check that the mod is working correctly.
 2. `/gamerule randomTickSpeed 999` - I recommend using this command to make the effect of the mod more evident.
 
 **Spectator mode won't work because it doesn't activate the surrounding chunks.**
+
+# **📦Where are most of the mods?**
+This topic is to talk about the transformation of some mods into global datapacks - in ordinary gameplay there won't be any change.
+
+In the long term, however, it will:
+- Greater compatibility
+- Fewer bugs
+- Lighter
+
+**All this because they don't alter the base code of the game itself and have less impact on your machine. Not to mention that only the server side will need to have these global datapacks.**
