@@ -3,7 +3,7 @@
 * 1.20.1 - LTS version, fixes only.
 
 # **🌐Why isn't modpack open-source?**
-Due to a lot of work I've decided that if you want the modpack source code, I'll send it to you.
+I'll release the source code for my modpacks as soon as they fix this [this bug.](https://github.com/packwiz/packwiz/issues/155)
 
 # **👀How can I check that the Apocalypse Solar mod is working?**
 There are two commands to check that the mod is working correctly.
