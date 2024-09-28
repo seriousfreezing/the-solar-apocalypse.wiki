@@ -2,9 +2,6 @@
 * 1.20.6 - Latest version of the Solar Apocalypse mod;
 * 1.20.1 - LTS version, fixes only.
 
-# **🌐Why isn't modpack open-source?**
-I'll release the source code for my modpacks as soon as they fix this [this bug.](https://github.com/packwiz/packwiz/issues/155)
-
 # **👀How can I check that the Apocalypse Solar mod is working?**
 There are two commands to check that the mod is working correctly.
 1. `/time set 9d` - This command will advance your world to day 9, so you can see all the fauna and flora burning.
