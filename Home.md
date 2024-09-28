@@ -1,7 +1,9 @@
-**Solar Apocalypse** is a simple modpack that tries to bring a much more **challenging experience together with a Solar event**, which will cause all flora and fauna to be burned in a short time.
+### Solar Apocalypse is a modpack that brings a much more challenging experience with a solar event, which will cause all the flora and fauna to burn in a short space of time.
 
-I strongly recommend that you first read the [CurseForge](https://www.curseforge.com/minecraft/modpacks/the-solar-apocalypse) page, where you'll find more information. This wiki is only for frequently asked questions, post-installation tips and suggestions.
+Use the sidebar to navigate the other tabs of the wiki!
 
 ***
 
-**Please use the sidebar to navigate.**
+**Links:**
+- [Download](https://www.curseforge.com/minecraft/modpacks/the-solar-apocalypse)
+- [Source Code](https://github.com/seriousfreezing/SolarApocalypse)
