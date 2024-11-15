@@ -1,6 +1,6 @@
 # **🔄🚀Supported Versions**
-* 1.21.1 - Latest possible version;
-* 1.20.1 - LTS version, fixes only.
+* 1.21.3 - Latest possible version;
+* 1.21.1 - LTS version, fixes only.
 
 # **⚙️The Apocalypse Solar mod is working?**
 Follow this step-by-step guide to find out if the Solar Apocalypse mod is really working properly:
