@@ -8,7 +8,7 @@ I recommend that you gather resources like any good start-up **(get tree sapling
 
 ### Materials:
 - 1x Kelp
-- 1x bucket of water
+- 1x Bucket of water
 - A few building blocks
 
 ### Step-by-step:
