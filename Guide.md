@@ -19,6 +19,8 @@ I recommend that you gather resources like any good start-up **(get tree sapling
 <img src="https://github.com/user-attachments/assets/072fc879-3ec6-419b-9c52-3c9b72fe8b9e" alt="drawing" width="25%"/>
 
 # ⏪ Are you playing older versions?
+**These are the events that will occur in your gameplay:**
+
 - **From the third day:** Mycelium and Grass will turn to dirt;
 
 ### Before 16.0.0:
