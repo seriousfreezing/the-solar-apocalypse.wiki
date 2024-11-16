@@ -1,5 +1,19 @@
 This is the page where you can find tips and suggestions for your gameplay.
 
 # 🧐 What should I do first?
-I recommend that you gather resources like any good start-up (get tree saplings too) and then start making a dirt path so that you have grass at your base. Then get two buckets of water and kelp so you can have an infinite water farm in your base. If you need glass, get a lot at the start because it will all turn to dust.
+I recommend that you gather resources like any good start-up (get tree saplings too) and then start making a dirt path so that you have grass at your base. Then get one bucket of water and kelp so you can have an infinite water farm in your base. If you need glass, get a lot at the start because it will all turn to dust.
 
+# 🚰 Is there any way to have infinite water?
+**Yes, there is, and the form below is the only one.**
+
+### Materials:
+- 1x Kelp
+- 1x bucket of water
+- A few building blocks
+
+### Step-by-step:
+1. Place water a block apart **(I recommend placing blocks around it so it doesn't spill)**;
+2. Put kelp in the block below;
+3. In the block marked Glowstone, you'll have water to pull out with a bucket!
+
+<img src="https://github.com/user-attachments/assets/5393ca71-3466-4b19-b79d-fe846086dbad" alt="drawing" width="40%"/>
