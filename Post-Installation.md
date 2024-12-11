@@ -11,7 +11,7 @@ To get these improvements add the mod [Concurrent Chunk Management Engine](https
 - [Modrinth Launcher](https://www.bisecthosting.com/clients/index.php?rp=/knowledgebase/571/How-to-add-and-remove-mods-from-a-Modrinth-modpack.html)
 - [Prism Launcher](https://prismlauncher.org/wiki/getting-started/download-mods/)
 
-# ⚙️The Apocalypse Solar mod is working?
+# ⚙️ The Apocalypse Solar mod is working?
 Follow this step-by-step guide to find out if the Solar Apocalypse mod is really working properly:
 1. `/time set 100d` - This command will advance your world to day 100, so you can see everything in the world burning;
 2. `/gamerule randomTickSpeed 999` - I recommend using this command to make the effect of the mod more evident.
