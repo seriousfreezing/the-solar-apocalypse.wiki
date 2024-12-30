@@ -3,7 +3,8 @@ This section describes how our support works.
 
 |Minecraft|Fabric|
 -|-
-|1.21.3|✅|
+|1.21.4|✅|
+|1.21.3|⚠️|
 |1.21.1|⏳|
 |1.21 and older|⚠️|
 - **✅ Latest:** These are versions that are under active development and will be supported;
