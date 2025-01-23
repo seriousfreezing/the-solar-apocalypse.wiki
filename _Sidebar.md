@@ -1,5 +1,5 @@
 - [Home](https://github.com/seriousfreezing/SolarApocalypse/wiki)
-- [Forks](https://github.com/seriousfreezing/SolarApocalypse/wiki/Forks)
+- [Forking Guidelines](https://github.com/seriousfreezing/SolarApocalypse/wiki/Forking-Guidelines)
   - [⚠️ Requirements](https://github.com/seriousfreezing/SolarApocalypse/wiki/Forks#%EF%B8%8F-requirements)
 - [Guide](https://github.com/seriousfreezing/SolarApocalypse/wiki/Guide)
   - [🧐 What should I do first?](https://github.com/seriousfreezing/SolarApocalypse/wiki/Guide#-what-should-i-do-first)
