@@ -1,3 +1,9 @@
+# 🍂 Seasons
+With each new Minecraft version, some mods may not get updated — whether due to Mojang's changes or other factors. To keep the experience fresh and engaging, I introduced the concept of `Seasons` for modpack updates.
+
+Each new season brings **new mods**, **fresh content**, and **exciting new features** tailored to the latest version of the game. This approach ensures that the modpack evolves with Minecraft, offering a **unique experience every time.**
+- Versions prior to 19.0 are classified as Season 0, as they share a similar structure.
+
 # 💬 Support
 This section describes how our support works.
 
