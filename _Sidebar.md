@@ -1,6 +1,7 @@
 - [Home](https://github.com/seriousfreezing/SolarApocalypse/wiki)
 - [Forking Guidelines](https://github.com/seriousfreezing/SolarApocalypse/wiki/Forking-Guidelines)
   - [⚠️ Requirements](https://github.com/seriousfreezing/SolarApocalypse/wiki/Forks#%EF%B8%8F-requirements)
+  - [📂 Specific Assets](https://github.com/seriousfreezing/SolarApocalypse/wiki/Forking-Guidelines#-specific-assets)
 - [Guide](https://github.com/seriousfreezing/SolarApocalypse/wiki/Guide)
   - [🧐 What should I do first?](https://github.com/seriousfreezing/SolarApocalypse/wiki/Guide#-what-should-i-do-first)
   - [🚰 Is there any way to have infinite water?](https://github.com/seriousfreezing/SolarApocalypse/wiki/Guide#-is-there-any-way-to-have-infinite-water)
