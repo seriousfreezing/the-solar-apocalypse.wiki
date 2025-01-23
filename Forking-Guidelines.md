@@ -11,9 +11,9 @@ If you're here, you’re likely interested in creating a fork based on or using 
   - [Mp3Rosa](https://www.instagram.com/_mp3rosa_)
 
 - Some assets in this modpack are licensed under [CC-NC-ND](https://www.tldrlegal.com/license/creative-commons-attribution-noncommercial-noderivs-cc-nc-nd), which means:
-  - ✅ You must credit Mp3Rosa when using these assets.
-  - ❌ You cannot use these assets for commercial purposes.
-  - ❌ You cannot modify these assets.
+  - You must credit Mp3Rosa when using these assets.
+  - You cannot use these assets for commercial purposes.
+  - You cannot modify these assets.
 
 # 📂 Specific Assets
 The following folders and all files within them are licensed under CC-NC-ND:
