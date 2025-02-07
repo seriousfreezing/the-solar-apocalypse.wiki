@@ -1,14 +1,22 @@
-# **🚀 Increased FPS**
-This section is dedicated to players who want more performance. In my tests, the average FPS was increased by 37%.
+# 🚀 Increased FPS
+Performance issues? In my tests, there was a **~37%** increase in average FPS.
 
-To get these improvements add the mod [```Concurrent Chunk Management Engine```](https://modrinth.com/mod/c2me-fabric) and [```Very Many Players```](https://modrinth.com/mod/vmp-fabric). 
-- I won't add it to the modpack because it's incompatible with some mods and unstable in some scenarios.
+### 🧪 Experimental
+It's very unstable and can cause incompatibility with many mods, as well as not being recommended for production use.
+- [**Concurrent Chunk Management Engine**](https://modrinth.com/mod/c2me-fabric)
+- [**Very Many Players**](https://modrinth.com/mod/vmp-fabric)
 
-**Don't know how to add a mod?**
-- [CurseForge Launcher](https://www.bisecthosting.com/clients/index.php?rp=/knowledgebase/247/How-to-add-and-remove-mods-from-a-CurseForge-modpack.html)
-- [GDLauncher](https://www.bisecthosting.com/clients/index.php?rp=/knowledgebase/327/How-to-add-and-remove-mods-on-a-GDLauncher-modpack.html)
-- [Modrinth Launcher](https://www.bisecthosting.com/clients/index.php?rp=/knowledgebase/571/How-to-add-and-remove-mods-from-a-Modrinth-modpack.html)
-- [Prism Launcher](https://prismlauncher.org/wiki/getting-started/download-mods/)
+### 🔍 Situational
+It's quite variable, so there may not be a noticeable increase in performance.
+- [**BadOptimizations**](https://modrinth.com/mod/badoptimizations)
+- [**ThreadTweak**](https://modrinth.com/mod/threadtweak)
+
+### 📦 How to Add Mods
+Some guides to help you through the process.
+- [**CurseForge Launcher**](https://www.bisecthosting.com/clients/index.php?rp=/knowledgebase/247/How-to-add-and-remove-mods-from-a-CurseForge-modpack.html)
+- [**GDLauncher**](https://www.bisecthosting.com/clients/index.php?rp=/knowledgebase/327/How-to-add-and-remove-mods-on-a-GDLauncher-modpack.html)
+- [**Modrinth Launcher**](https://www.bisecthosting.com/clients/index.php?rp=/knowledgebase/571/How-to-add-and-remove-mods-from-a-Modrinth-modpack.html)
+- [**Prism Launcher**](https://prismlauncher.org/wiki/getting-started/download-mods/)
 
 # ⚙️ The Apocalypse Solar mod is working?
 Follow this step-by-step guide to find out if the Solar Apocalypse mod is really working properly:
