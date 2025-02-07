@@ -22,9 +22,8 @@ Once a month there should be an update.
 
 # ⚙️ Update Structure
 The updates have a logic behind them, based on [Semantic Versioning](https://semver.org/), which I apply as follows:
-- **1**.y.z - Versions where features have been added, removed or changed;
-- x.**1**.z - Versions where there is some tweaking or things that don't change much in your game;
-- x.y.**1** - Versions where there is only an update or bug fix.
+- **1**.y - Versions where features have been added, removed or changed;
+- x.**1** - Versions where there is some tweaking, bug fixes or things that don't change much in your game.
 
 ### Development Stages
 Every time I update the modpack to a new version of Minecraft, I publish in the ```🧪 Alpha``` status to indicate that it may not be as playable and may have many problems. And as the updates pass, it goes to ```🔧 Beta``` and then ```🚀 Release``` status, both of which indicate improvements in stability, performance and features.
