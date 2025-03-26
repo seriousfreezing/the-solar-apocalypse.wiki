@@ -9,6 +9,7 @@
   - [🚀 Increased FPS](https://github.com/seriousfreezing/SolarApocalypse/wiki/Post-Installation#-increased-fps)
   - [⚙️ The Apocalypse Solar mod is working?](https://github.com/seriousfreezing/SolarApocalypse/wiki/Post-Installation#%EF%B8%8Fthe-apocalypse-solar-mod-is-working)
 - [Support Policy](https://github.com/seriousfreezing/SolarApocalypse/wiki/Support-Policy)
-  - [💬 Support](https://github.com/seriousfreezing/SolarApocalypse/wiki/Support-Policy#-support)
+  - [🍂 Seasons](https://github.com/seriousfreezing/SolarApocalypse/wiki/Support-Policy#-seasons)
+  - [🛠️ Supported Versions](https://github.com/seriousfreezing/SolarApocalypse/wiki/Support-Policy#%EF%B8%8F-supported-versions)
   - [🔄 Update Frequency](https://github.com/seriousfreezing/SolarApocalypse/wiki/Support-Policy#-update-frequency)
   - [⚙️ Update Structure](https://github.com/seriousfreezing/SolarApocalypse/wiki/Support-Policy#%EF%B8%8F-update-structure)
