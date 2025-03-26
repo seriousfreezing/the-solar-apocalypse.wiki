@@ -16,3 +16,12 @@ Clarifies what is **allowed and what is not** when forking or using its assets.
 |./resourcepacks/ApocalypseTweaks.zip/assets/onlyhammersandexcavators/|
 |./resourcepacks/ApocalypseTweaks.zip/assets/toms_storage/|
 |./resourcepacks/ApocalypseTweaks.zip/assets/toughasnails/|
+
+# 🏆 Credits
+This modpack draws inspiration from various projects, blending ideas, descriptions, and assets to craft a unique and cohesive experience.  
+**Don't forget to check out their incredible work!**
+- **[Adrenaline](https://modrinth.com/modpack/adrenaline)**
+- **[Fabulously Optimized](https://modrinth.com/modpack/fabulously-optimized)**
+- **[Simply Optimized](https://modrinth.com/modpack/sop)**
+- **[Sodium](https://modrinth.com/mod/sodium)**
+- **[Vanilla Tweaks](https://vanillatweaks.net/about/)**
