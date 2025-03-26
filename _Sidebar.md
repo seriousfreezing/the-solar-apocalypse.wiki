@@ -1,6 +1,7 @@
 - [Home](https://github.com/seriousfreezing/SolarApocalypse/wiki)
 - [Disclaimers](https://github.com/seriousfreezing/SolarApocalypse/wiki/Disclaimers)
   - [📝 Terms of Use](https://github.com/seriousfreezing/SolarApocalypse/wiki/Disclaimers#-terms-of-use)
+  - [🏆 Credits](https://github.com/seriousfreezing/SolarApocalypse/wiki/Disclaimers#-credits)
 - [Guide](https://github.com/seriousfreezing/SolarApocalypse/wiki/Guide)
   - [🧐 What should I do first?](https://github.com/seriousfreezing/SolarApocalypse/wiki/Guide#-what-should-i-do-first)
   - [🚰 Is there any way to have infinite water?](https://github.com/seriousfreezing/SolarApocalypse/wiki/Guide#-is-there-any-way-to-have-infinite-water)
